@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="ApplyDiff icon post services id">
+  <rect width="1080" height="1080" fill="#f0e7d6"/>
+  <text x="80" y="130" font-family="system-ui,sans-serif" font-size="42" font-weight="700" fill="#14110d">Apa yang dilakukan</text>
+  <g transform="translate(240 240) scale(1.15)"><rect x="24" y="24" width="464" height="464" rx="104" fill="#fbf4e6" stroke="#c9bfa6" stroke-width="6"/>
+  <g transform="translate(106 106) scale(0.586)">
+    <defs><linearGradient id="sqgB57A1F" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e7cc"/><stop offset="1" stop-color="#c5b69b"/></linearGradient></defs>
+    <path class="pop" d="M150 0H384L512 128V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqgB57A1F)"/>
+    <path class="pop d2" d="M384 0L512 128H384Z" fill="#d15a3e"/>
+    <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
+    <g>
+      <path class="draw d3" d="M196 190 V370" stroke="#c98a1e" stroke-width="30" stroke-linecap="round" style="--l:185"/>
+      <path class="draw d3" d="M196 250 C 196 310, 236 346, 300 346" fill="none" stroke="#c98a1e" stroke-width="30" stroke-linecap="round" style="--l:155"/>
+      <circle class="pop d4" cx="196" cy="190" r="24" fill="#c98a1e"/>
+      <circle class="pop d4" cx="196" cy="370" r="24" fill="#c98a1e"/>
+      <circle class="pop d4" cx="300" cy="346" r="24" fill="#c98a1e"/>
+    </g>
+    </g>
+  </g></g>
+  <text x="80" y="912" font-family="system-ui,sans-serif" font-size="52" font-weight="650" fill="#14110d">ApplyDiff</text>
+  <text x="80" y="966" font-family="system-ui,sans-serif" font-size="26" fill="#7a6d57">Tinjau perubahan CV sebelum jadi PDF.</text>
+  <rect x="80" y="1000" width="180" height="8" rx="4" fill="#B57A1F"/>
+  <text x="880" y="1024" font-family="ui-monospace,Menlo,monospace" font-size="20" fill="#a99b83" text-anchor="end">levidev.studio</text>
+</svg>
