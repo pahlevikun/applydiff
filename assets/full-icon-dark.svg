@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="ApplyDiff icon full">
-  <rect width="512" height="512" fill="#14110d"/>
-  <g transform="translate(96 40) scale(0.625)"><rect x="24" y="24" width="464" height="464" rx="104" fill="#14110d" stroke="#2f2a21" stroke-width="6"/>
+  <rect width="512" height="512" fill="#16130b"/>
+  <g transform="translate(96 40) scale(0.625)"><rect x="24" y="24" width="464" height="464" rx="104" fill="#16130b" stroke="#332e1d" stroke-width="6"/>
   <g transform="translate(106 106) scale(0.586)">
-    <defs><linearGradient id="sqgB57A1F" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c18f43"/><stop offset="1" stop-color="#916219"/></linearGradient></defs>
+    <defs><linearGradient id="sqgB57A1F" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e7b41d"/><stop offset="1" stop-color="#aa8000"/></linearGradient></defs>
     <path class="pop" d="M150 0H400L512 112V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqgB57A1F)"/>
-    <path class="pop d2" d="M400 0L512 112H400Z" fill="#f27b5c"/>
+    <path class="pop d2" d="M400 0L512 112H400Z" fill="#FBF0D8"/>
     <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
     <g>
       <path class="draw d3" d="M196 190 V370" stroke="#ffffff" stroke-width="30" stroke-linecap="round" style="--l:185"/>
@@ -15,6 +15,6 @@
     </g>
     </g>
   </g></g>
-  <text class="word" x="256" y="428" text-anchor="middle" font-family="system-ui,sans-serif" font-size="44" font-weight="650" fill="#e9e1ce" letter-spacing="0.5">ApplyDiff</text>
-  <text class="tag" x="256" y="462" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" fill="#B2A994">Review CV changes before a PDF.</text>
+  <text class="word" x="256" y="428" text-anchor="middle" font-family="system-ui,sans-serif" font-size="44" font-weight="650" fill="#f1ebc6" letter-spacing="0.5">ApplyDiff</text>
+  <text class="tag" x="256" y="462" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" fill="#bbb48b">Review CV changes before a PDF.</text>
 </svg>
