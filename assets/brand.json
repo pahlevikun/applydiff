@@ -1,0 +1,23 @@
+{
+  "product": "ApplyDiff",
+  "id": "applydiff",
+  "selection": "A",
+  "tagline": "Review your CV edits",
+  "workflow": [
+    "Review",
+    "Edit",
+    "Export"
+  ],
+  "colors": [
+    "#ffe087",
+    "#f3b636",
+    "#5f4d29",
+    "#fffbec"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "darkIconColors": [
+    "#39372b",
+    "#1e211d"
+  ]
+}

@@ -1,13 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-<defs><linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EABE3B"/><stop offset="1" stop-color="#7E5F02"/></linearGradient></defs>
-<path d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#plate)"/>
-<g transform="translate(-20.9 -59.0) scale(1.121)"><g transform="translate(256 272) scale(1.12) translate(-256 -272)">
-    <g>
-      <path  d="M196 190 V370" stroke="#ffffff" stroke-width="30" stroke-linecap="round" />
-      <path  d="M196 250 C 196 310, 236 346, 300 346" fill="none" stroke="#ffffff" stroke-width="30" stroke-linecap="round" />
-      <circle  cx="196" cy="190" r="24" fill="#ffffff"/>
-      <circle  cx="196" cy="370" r="24" fill="#ffffff"/>
-      <circle  cx="300" cy="346" r="24" fill="#ffffff"/>
-    </g>
-    </g></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="ApplyDiff"><g transform="scale(2.56)"><defs><linearGradient id="bg" x2=".75" y2="1"><stop stop-color="#ffe087"/><stop offset="1" stop-color="#f3b636"/></linearGradient><clipPath id="mask"><rect width="200" height="200" rx="46"/></clipPath></defs><g clip-path="url(#mask)"><rect width="200" height="200" fill="url(#bg)"/><g transform="rotate(-11 100 100)"><rect fill="#3a3025" x="24" y="29" width="112" height="132" rx="13"/><path fill="none" stroke="#ffa07d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" d="M45 65h35"/><path fill="none" stroke="#9b8971" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M45 94h38M45 116h28"/></g><g class="slide"><g transform="rotate(9 100 100)"><rect fill="#fff6da" x="75" y="41" width="104" height="131" rx="14"/><path fill="none" stroke="#313529" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" d="M102 117h49M102 140h32M109 82h36m-18-18v36"/></g></g></g></g></svg>
